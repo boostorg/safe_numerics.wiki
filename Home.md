@@ -1,1 +1,1 @@
-For on line documentation of this library see www.blincubator.rrsd.com
+For on line documentation of this library see http://www.blincubator.rrsd.com/index.html
